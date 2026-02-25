@@ -1,0 +1,1 @@
+{"uuid":"89641b02-63fc-4694-bd80-f69511ea5277","name":"\"before all\" hook: __allure_before_hook__","children":["ff549024-f34b-4187-89cd-689a7137d9ee"],"befores":[{"status":"passed","statusDetails":{},"stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1752648822594,"name":"\"before all\" hook: __allure_before_hook__","stop":1752648822641}],"afters":[]}

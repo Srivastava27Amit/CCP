@@ -1,0 +1,36 @@
+{
+    "auth": {
+        "username": "anshutyagi_ewj3mz",
+        "access_key": "egTqEBrsY7muTkCrYxEZ"
+    },
+    "browsers": [
+        {
+            "browser": "chrome",
+            "os": "Windows 11",
+            "versions": [
+                "latest"
+            ]
+        }
+    ],
+    "run_settings": {
+        "cypress_config_file": "./cypress.config.ts",
+        "project_name": "CCP",
+        "build_name": "Build 1",
+        "parallels": 1,
+        "cypress_version": "13.latest",
+        "npm_dependencies": {
+            "typescript": "^5.4.5",
+            "ts-node": "^10.9.2"
+        },
+        "specs": [
+            "cypress/e2e/**/*.feature"
+        ],
+        "exclude": [
+            "some-folder/test.js",
+            "static/*.pdf"
+        ]
+    },
+    "connection_settings": {
+        "local": false
+    }
+}
